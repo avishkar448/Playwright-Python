@@ -1,0 +1,1 @@
+{"uuid": "b95cca29-b5b1-4231-9479-f2e9d4c5882b", "children": ["318b33f0-9cb5-4458-96fb-0de419e362d3"], "befores": [{"name": "connect_options", "status": "passed", "start": 1798039751779, "stop": 1798039751779}], "afters": [{"name": "connect_options::<lambda>", "start": 1798039776483}], "start": 1798039751779, "stop": 1798039776483}

@@ -1,0 +1,29 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+h1 {
+    color: #1f3c88;
+    font-size: 28px;
+}
+
+h2 {
+    color: #243b53;
+}
+
+table {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #1f3c88 !important;
+    color: white !important;
+    padding: 12px !important;
+}
+
+td {
+    padding: 10px !important;
+}
